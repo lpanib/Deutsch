@@ -1,0 +1,416 @@
+{
+  "unidad": 1,
+  "tema": 5,
+  "titulo": "Artículos definidos e indefinidos",
+  "contenido": {
+    "explicacion": {
+      "titulo": "1️⃣ EXPLICACIÓN",
+      "secciones": [
+        {
+          "subtitulo": "Artículos definidos",
+          "ejemplos": [
+            "der (masculino): der Mann, der Tisch",
+            "die (femenino): die Frau, die Tür",
+            "das (neutro): das Kind, das Buch"
+          ],
+          "nota_importante": "En plural TODOS usan 'die': die Männer, die Frauen, die Kinder."
+        },
+        {
+          "subtitulo": "Artículos indefinidos",
+          "ejemplos": [
+            "ein (masculino/neutro): ein Mann, ein Buch",
+            "eine (femenino): eine Frau, eine Tür"
+          ],
+          "nota_importante": "En plural NO hay artículo indefinido."
+        },
+        {
+          "subtitulo": "Género",
+          "ejemplos": [
+            "der Tisch (la mesa) - masculino en alemán",
+            "das Buch (el libro) - neutro en alemán"
+          ],
+          "nota_importante": "El género NO siempre coincide con el español. Debes memorizarlo."
+        },
+        {
+          "subtitulo": "Regla especial: -chen, -lein",
+          "ejemplos": [
+            "das Mädchen (la niña) - neutro",
+            "das Fräulein (la señorita) - neutro"
+          ],
+          "nota_importante": "Sustantivos con '-chen' o '-lein' son SIEMPRE neutros."
+        },
+        {
+          "subtitulo": "Errores muy comunes",
+          "errores": [
+            {
+              "error": "Asumir que el género es igual que en español",
+              "correccion": "Memoriza el género de cada sustantivo",
+              "explicacion": "'der Tisch' (mesa) es masculino aunque en español sea femenino."
+            },
+            {
+              "error": "Confundir 'ein' y 'eine'",
+              "correccion": "'ein' para masculino/neutro, 'eine' para femenino",
+              "explicacion": "ein Mann, ein Buch, eine Frau."
+            },
+            {
+              "error": "Olvidar que el plural siempre es 'die'",
+              "correccion": "En plural siempre 'die'",
+              "explicacion": "der Mann → die Männer, die Frau → die Frauen."
+            }
+          ]
+        }
+      ]
+    },
+    "ejercicios": {
+      "titulo": "2️⃣ EJERCICIOS INTERACTIVOS",
+      "nivel": "fácil → medio → reto",
+      "ejercicios": [
+        {
+          "id": 1,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene un ERROR típico?",
+          "opciones": [
+            "der Mann",
+            "die Tisch",
+            "das Buch",
+            "die Frau"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 2,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el artículo CORRECTO para 'Buch'?",
+          "opciones": [
+            "der",
+            "die",
+            "das",
+            "ein"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 15
+        },
+        {
+          "id": 3,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene un ERROR?",
+          "opciones": [
+            "ein Mann",
+            "eine Mann",
+            "ein Buch",
+            "eine Frau"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 4,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "ES → DE",
+          "texto": "una mujer",
+          "respuesta_correcta": "eine Frau",
+          "puntos": 15
+        },
+        {
+          "id": 5,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "DE → ES",
+          "texto": "die Kinder",
+          "respuesta_correcta": "los niños",
+          "respuestas_alternativas": ["las niñas", "los niños y las niñas"],
+          "puntos": 15
+        },
+        {
+          "id": 6,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el artículo en plural?",
+          "opciones": [
+            "der",
+            "die",
+            "das",
+            "Depende del género"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 7,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el género de 'Mädchen' (niña)?",
+          "opciones": [
+            "Masculino (der)",
+            "Femenino (die)",
+            "Neutro (das)",
+            "Puede ser cualquiera"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 15
+        },
+        {
+          "id": 8,
+          "tipo": "comprension_lectora",
+          "nivel": "medio",
+          "texto": "Das ist ein Buch. Das Buch ist neu.",
+          "pregunta": "¿Qué artículo usa 'Buch'?",
+          "opciones": [
+            "der",
+            "die",
+            "das",
+            "ein"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 15
+        },
+        {
+          "id": 9,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál contiene DOS errores típicos?",
+          "opciones": [
+            "der Mann und die Frau",
+            "die Mann und der Frau",
+            "der Mann und das Frau",
+            "die Mann und die Frau"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 10,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "el hombre y la mujer",
+          "respuesta_correcta": "der Mann und die Frau",
+          "puntos": 20
+        },
+        {
+          "id": 11,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es el ERROR más común con 'Mädchen'?",
+          "opciones": [
+            "Usar 'die' porque significa 'niña'",
+            "Usar 'der' porque parece masculino",
+            "Usar 'das' porque termina en '-chen'",
+            "No usar artículo"
+          ],
+          "respuesta_correcta": 0,
+          "puntos": 20
+        },
+        {
+          "id": 12,
+          "tipo": "comprension_lectora",
+          "nivel": "reto",
+          "texto": "Das ist ein Mädchen. Das Mädchen ist schön.",
+          "pregunta": "¿Qué artículo usa 'Mädchen'?",
+          "opciones": [
+            "der",
+            "die",
+            "das",
+            "eine"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 20
+        },
+        {
+          "id": 13,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "un libro y una mujer",
+          "respuesta_correcta": "ein Buch und eine Frau",
+          "puntos": 20
+        },
+        {
+          "id": 14,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es la forma CORRECTA completa?",
+          "opciones": [
+            "die Männer und die Frauen",
+            "der Männer und die Frauen",
+            "die Männer und der Frauen",
+            "der Männer und der Frauen"
+          ],
+          "respuesta_correcta": 0,
+          "puntos": 25
+        },
+        {
+          "id": 15,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál contiene un ERROR de género típico de hispanohablantes?",
+          "opciones": [
+            "der Tisch (mesa)",
+            "die Tisch (mesa)",
+            "das Buch (libro)",
+            "die Buch (libro)"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        }
+      ]
+    },
+    "correccion": {
+      "titulo": "3️⃣ CORRECCIÓN Y FEEDBACK",
+      "ejercicios": [
+        {
+          "id": 1,
+          "respuesta_correcta": "die Tisch",
+          "explicacion": "Correcto. Error: 'Tisch' es masculino, debe ser 'der Tisch'.",
+          "feedback_motivador": "¡Bien detectado! 'Tisch' es masculino aunque 'mesa' sea femenino en español."
+        },
+        {
+          "id": 2,
+          "respuesta_correcta": "das",
+          "explicacion": "Correcto. 'Buch' es neutro, usa 'das'.",
+          "feedback_motivador": "¡Perfecto! Ya conoces el género de 'Buch'."
+        },
+        {
+          "id": 3,
+          "respuesta_correcta": "eine Mann",
+          "explicacion": "Correcto. Error: 'Mann' es masculino, debe ser 'ein Mann'.",
+          "feedback_motivador": "¡Bien detectado! 'Mann' es masculino, usa 'ein'."
+        },
+        {
+          "id": 4,
+          "respuesta_correcta": "eine Frau",
+          "explicacion": "Correcto. 'Frau' es femenino, usa 'eine'.",
+          "feedback_motivador": "¡Perfecto! Ya traduces correctamente."
+        },
+        {
+          "id": 5,
+          "respuesta_correcta": "los niños",
+          "explicacion": "Correcto. 'die Kinder' = los niños (plural siempre 'die').",
+          "feedback_motivador": "¡Bien! Ya traduces el plural correctamente."
+        },
+        {
+          "id": 6,
+          "respuesta_correcta": "die",
+          "explicacion": "Correcto. En plural siempre 'die', sin importar el género singular.",
+          "feedback_motivador": "¡Perfecto! Ya conoces esta regla importante."
+        },
+        {
+          "id": 7,
+          "respuesta_correcta": "Neutro (das)",
+          "explicacion": "Correcto. 'Mädchen' termina en '-chen', por tanto es neutro.",
+          "feedback_motivador": "¡Excelente! Ya conoces esta regla especial."
+        },
+        {
+          "id": 8,
+          "respuesta_correcta": "das",
+          "explicacion": "Correcto. El texto muestra 'das Buch', por tanto es neutro.",
+          "feedback_motivador": "¡Bien! Ya identificas el género en contexto."
+        },
+        {
+          "id": 9,
+          "respuesta_correcta": "die Mann und der Frau",
+          "explicacion": "Correcto. Dos errores: 'Mann' es masculino (der), 'Frau' es femenino (die).",
+          "feedback_motivador": "¡Excelente! Ya detectas múltiples errores."
+        },
+        {
+          "id": 10,
+          "respuesta_correcta": "der Mann und die Frau",
+          "explicacion": "Correcto. 'Mann' = masculino (der), 'Frau' = femenino (die).",
+          "feedback_motivador": "¡Perfecto! Ya traduces frases completas."
+        },
+        {
+          "id": 11,
+          "respuesta_correcta": "Usar 'die' porque significa 'niña'",
+          "explicacion": "Correcto. Error común: pensar que 'Mädchen' es femenino por su significado.",
+          "feedback_motivador": "¡Perfecto! Ya conoces este error típico."
+        },
+        {
+          "id": 12,
+          "respuesta_correcta": "das",
+          "explicacion": "Correcto. 'Mädchen' termina en '-chen', por tanto es neutro (das).",
+          "feedback_motivador": "¡Excelente! Ya aplicas la regla de '-chen'."
+        },
+        {
+          "id": 13,
+          "respuesta_correcta": "ein Buch und eine Frau",
+          "explicacion": "Correcto. 'Buch' = neutro (ein), 'Frau' = femenino (eine).",
+          "feedback_motivador": "¡Increíble! Ya traduces correctamente ambos géneros."
+        },
+        {
+          "id": 14,
+          "respuesta_correcta": "die Männer und die Frauen",
+          "explicacion": "Correcto. En plural siempre 'die', sin importar el género singular.",
+          "feedback_motivador": "¡Perfecto! Ya dominas el plural completamente."
+        },
+        {
+          "id": 15,
+          "respuesta_correcta": "die Tisch (mesa)",
+          "explicacion": "Correcto. Error típico: asumir que 'Tisch' es femenino porque 'mesa' lo es en español.",
+          "feedback_motivador": "¡Excelente! Ya conoces este error muy común."
+        }
+      ]
+    },
+    "puntuacion": {
+      "titulo": "4️⃣ PUNTUACIÓN",
+      "sistema": {
+        "descripcion": "Sistema de puntos estilo Duolingo",
+        "puntos_por_ejercicio": {
+          "facil": 10,
+          "medio": 15,
+          "reto": 20
+        },
+        "penalizacion_errores": "Se resta 2 puntos por cada error en ejercicios fáciles, 3 puntos en medios y 5 puntos en retos",
+        "puntuacion_maxima": 270,
+        "valoraciones": [
+          {
+            "rango": "243-270 puntos",
+            "estrellas": "⭐⭐⭐⭐⭐",
+            "mensaje": "¡Perfecto! Dominas completamente los artículos alemanes. 🏆"
+          },
+          {
+            "rango": "216-242 puntos",
+            "estrellas": "⭐⭐⭐⭐☆",
+            "mensaje": "¡Excelente! Tienes un muy buen dominio de los artículos. 🌟"
+          },
+          {
+            "rango": "189-215 puntos",
+            "estrellas": "⭐⭐⭐☆☆",
+            "mensaje": "¡Muy bien! Tienes un buen nivel, sigue practicando. 💪"
+          },
+          {
+            "rango": "162-188 puntos",
+            "estrellas": "⭐⭐☆☆☆",
+            "mensaje": "Bien, pero necesitas repasar los artículos. 📚"
+          },
+          {
+            "rango": "0-161 puntos",
+            "estrellas": "⭐☆☆☆☆",
+            "mensaje": "No te desanimes, repasa la explicación y vuelve a intentarlo. 💪"
+          }
+        ]
+      },
+      "desglose_ejercicios": [
+        {"id": 1, "puntos": 15},
+        {"id": 2, "puntos": 15},
+        {"id": 3, "puntos": 15},
+        {"id": 4, "puntos": 15},
+        {"id": 5, "puntos": 15},
+        {"id": 6, "puntos": 15},
+        {"id": 7, "puntos": 15},
+        {"id": 8, "puntos": 15},
+        {"id": 9, "puntos": 20},
+        {"id": 10, "puntos": 20},
+        {"id": 11, "puntos": 20},
+        {"id": 12, "puntos": 20},
+        {"id": 13, "puntos": 20},
+        {"id": 14, "puntos": 25},
+        {"id": 15, "puntos": 20}
+      ]
+    }
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "unidad": 1,
+  "tema": 3,
+  "titulo": "Números del 0 al 20",
+  "contenido": {
+    "explicacion": {
+      "titulo": "1️⃣ EXPLICACIÓN",
+      "secciones": [
+        {
+          "subtitulo": "Números básicos (0-12)",
+          "ejemplos": [
+            "null (0), eins (1), zwei (2), drei (3), vier (4), fünf (5)",
+            "sechs (6), sieben (7), acht (8), neun (9), zehn (10)",
+            "elf (11), zwölf (12)"
+          ],
+          "nota_importante": "Del 0 al 12 son palabras únicas. Memorízalas."
+        },
+        {
+          "subtitulo": "Números del 13 al 19",
+          "ejemplos": [
+            "dreizehn (13), vierzehn (14), fünfzehn (15)",
+            "sechzehn (16), siebzehn (17), achtzehn (18), neunzehn (19)"
+          ],
+          "reglas_especiales": [
+            "16: sechs → sechzehn (pierde la 's')",
+            "17: sieben → siebzehn (pierde 'en')"
+          ],
+          "nota_importante": "Patrón: número + zehn. Se escribe junto."
+        },
+        {
+          "subtitulo": "Número 20",
+          "ejemplos": [
+            "zwanzig (20)"
+          ],
+          "nota_importante": "Palabra única, no sigue el patrón anterior."
+        },
+        {
+          "subtitulo": "Números con sustantivos",
+          "ejemplos": [
+            "eins (solo) → ein Buch (con sustantivo)",
+            "zwei Bücher, drei Frauen (del 2 en adelante no cambian)"
+          ],
+          "nota_importante": "Con sustantivos: 'eins' → 'ein' o 'eine' según el género."
+        },
+        {
+          "subtitulo": "Edad: Wie alt bist du?",
+          "ejemplos": [
+            "Wie alt bist du? (informal)",
+            "Wie alt sind Sie? (formal)",
+            "Ich bin zwanzig Jahre alt."
+          ],
+          "nota_importante": "Siempre di 'Jahre alt' después del número."
+        },
+        {
+          "subtitulo": "Errores muy comunes",
+          "errores": [
+            {
+              "error": "Decir 'sechszehn' en lugar de 'sechzehn'",
+              "correccion": "Es 'sechzehn' (sin 's')",
+              "explicacion": "El 6 ('sechs') pierde la 's' final en 'sechzehn'."
+            },
+            {
+              "error": "Decir 'siebenzehn' en lugar de 'siebzehn'",
+              "correccion": "Es 'siebzehn' (sin 'en')",
+              "explicacion": "El 7 ('sieben') pierde 'en' en 'siebzehn'."
+            },
+            {
+              "error": "Usar 'eins' con sustantivos",
+              "correccion": "Con sustantivos usa 'ein' o 'eine'",
+              "explicacion": "'eins' solo cuando está solo. Con sustantivos: 'ein Buch'."
+            },
+            {
+              "error": "Olvidar 'Jahre alt' al decir la edad",
+              "correccion": "Siempre di 'Jahre alt'",
+              "explicacion": "En alemán siempre se dice 'años' después del número."
+            }
+          ]
+        }
+      ]
+    },
+    "ejercicios": {
+      "titulo": "2️⃣ EJERCICIOS INTERACTIVOS",
+      "nivel": "fácil → medio → reto",
+      "ejercicios": [
+        {
+          "id": 1,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene un ERROR típico?",
+          "opciones": [
+            "sechzehn",
+            "sechszehn",
+            "siebzehn",
+            "achtzehn"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 2,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la forma CORRECTA de decir 'un libro'?",
+          "opciones": [
+            "eins Buch",
+            "ein Buch",
+            "eine Buch",
+            "zwei Buch"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 3,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene un ERROR?",
+          "opciones": [
+            "Ich bin fünfzehn Jahre alt",
+            "Ich bin fünfzehn alt",
+            "Ich bin fünfzehn Jahre",
+            "Ich bin fünfzehn alt Jahre"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 4,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "ES → DE",
+          "texto": "diecisiete",
+          "respuesta_correcta": "siebzehn",
+          "puntos": 15
+        },
+        {
+          "id": 5,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "DE → ES",
+          "texto": "sechzehn",
+          "respuesta_correcta": "dieciséis",
+          "puntos": 15
+        },
+        {
+          "id": 6,
+          "tipo": "ordenar_palabras",
+          "nivel": "medio",
+          "palabras": ["alt", "bin", "Ich", "zwanzig", "Jahre"],
+          "respuesta_correcta": "Ich bin zwanzig Jahre alt",
+          "puntos": 15
+        },
+        {
+          "id": 7,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la diferencia entre 'eins' y 'ein'?",
+          "opciones": [
+            "No hay diferencia",
+            "'eins' está solo, 'ein' va con sustantivo",
+            "'eins' es plural, 'ein' es singular",
+            "'eins' es formal, 'ein' es informal"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 8,
+          "tipo": "comprension_lectora",
+          "nivel": "medio",
+          "texto": "Ich bin fünfzehn Jahre alt.",
+          "pregunta": "¿Cuántos años tiene la persona?",
+          "opciones": [
+            "5",
+            "15",
+            "50",
+            "55"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 9,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál contiene DOS errores típicos?",
+          "opciones": [
+            "Ich bin siebenzehn Jahre alt",
+            "Ich bin siebzehn alt",
+            "Ich bin siebzehn Jahre alt",
+            "Ich bin siebenzehn alt"
+          ],
+          "respuesta_correcta": 3,
+          "puntos": 20
+        },
+        {
+          "id": 10,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "Tengo dieciséis años.",
+          "respuesta_correcta": "Ich bin sechzehn Jahre alt.",
+          "puntos": 20
+        },
+        {
+          "id": 11,
+          "tipo": "ordenar_palabras",
+          "nivel": "reto",
+          "palabras": ["alt", "bin", "Ich", "neunzehn", "Jahre", "und", "komme", "aus", "Madrid"],
+          "respuesta_correcta": "Ich bin neunzehn Jahre alt und komme aus Madrid",
+          "puntos": 20
+        },
+        {
+          "id": 12,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es el ERROR más común al escribir '17'?",
+          "opciones": [
+            "Escribirlo separado: 'sieb zehn'",
+            "Olvidar quitar 'en': 'siebenzehn'",
+            "Escribirlo con guión: 'sieb-zehn'",
+            "Escribirlo con mayúscula: 'Siebzehn'"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 13,
+          "tipo": "comprension_lectora",
+          "nivel": "reto",
+          "texto": "Hallo! Ich bin Anna. Ich bin achtzehn Jahre alt. Ich komme aus Berlin.",
+          "pregunta": "¿Cuántos años tiene Anna?",
+          "opciones": [
+            "8",
+            "18",
+            "80",
+            "28"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 14,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "Tengo diecisiete años y vengo de Barcelona.",
+          "respuesta_correcta": "Ich bin siebzehn Jahre alt und ich komme aus Barcelona.",
+          "puntos": 25
+        },
+        {
+          "id": 15,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es la forma CORRECTA completa?",
+          "opciones": [
+            "Ich bin zwanzig alt",
+            "Ich bin zwanzig Jahre",
+            "Ich bin zwanzig Jahre alt",
+            "Ich bin zwanzig alt Jahre"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 20
+        }
+      ]
+    },
+    "correccion": {
+      "titulo": "3️⃣ CORRECCIÓN Y FEEDBACK",
+      "ejercicios": [
+        {
+          "id": 1,
+          "respuesta_correcta": "sechszehn",
+          "explicacion": "Correcto. Error: debe ser 'sechzehn' (sin 's').",
+          "feedback_motivador": "¡Bien detectado! 'sechs' pierde la 's' en 'sechzehn'."
+        },
+        {
+          "id": 2,
+          "respuesta_correcta": "ein Buch",
+          "explicacion": "Correcto. Con sustantivos usa 'ein', no 'eins'.",
+          "feedback_motivador": "¡Perfecto! Ya conoces esta regla importante."
+        },
+        {
+          "id": 3,
+          "respuesta_correcta": "Ich bin fünfzehn alt",
+          "explicacion": "Correcto. Error: falta 'Jahre'. Debe ser 'Jahre alt'.",
+          "feedback_motivador": "¡Bien detectado! Siempre 'Jahre alt'."
+        },
+        {
+          "id": 4,
+          "respuesta_correcta": "siebzehn",
+          "explicacion": "Correcto. 'sieben' pierde 'en' en 'siebzehn'.",
+          "feedback_motivador": "¡Perfecto! Ya conoces esta regla especial."
+        },
+        {
+          "id": 5,
+          "respuesta_correcta": "dieciséis",
+          "explicacion": "Correcto. 'sechzehn' = dieciséis.",
+          "feedback_motivador": "¡Bien! Ya traduces números compuestos."
+        },
+        {
+          "id": 6,
+          "respuesta_correcta": "Ich bin zwanzig Jahre alt",
+          "explicacion": "Correcto. Orden: sujeto + verbo + número + Jahre alt.",
+          "feedback_motivador": "¡Excelente! Ya ordenas frases de edad."
+        },
+        {
+          "id": 7,
+          "respuesta_correcta": "'eins' está solo, 'ein' va con sustantivo",
+          "explicacion": "Correcto. 'eins' solo, 'ein/eine' con sustantivos.",
+          "feedback_motivador": "¡Perfecto! Ya entiendes la diferencia."
+        },
+        {
+          "id": 8,
+          "respuesta_correcta": "15",
+          "explicacion": "Correcto. 'fünfzehn' = 15.",
+          "feedback_motivador": "¡Bien! Ya identificas números en contexto."
+        },
+        {
+          "id": 9,
+          "respuesta_correcta": "Ich bin siebenzehn alt",
+          "explicacion": "Correcto. Dos errores: 'siebenzehn' (debe ser 'siebzehn') y falta 'Jahre'.",
+          "feedback_motivador": "¡Excelente! Ya detectas múltiples errores."
+        },
+        {
+          "id": 10,
+          "respuesta_correcta": "Ich bin sechzehn Jahre alt.",
+          "explicacion": "Correcto. 'sechzehn' (sin 's' de 'sechs').",
+          "feedback_motivador": "¡Perfecto! Ya traduces correctamente."
+        },
+        {
+          "id": 11,
+          "respuesta_correcta": "Ich bin neunzehn Jahre alt und komme aus Madrid",
+          "explicacion": "Correcto. Orden correcto con 'und'.",
+          "feedback_motivador": "¡Increíble! Ya ordenas frases complejas."
+        },
+        {
+          "id": 12,
+          "respuesta_correcta": "Olvidar quitar 'en': 'siebenzehn'",
+          "explicacion": "Correcto. Error común: 'sieben' → 'siebzehn' (sin 'en').",
+          "feedback_motivador": "¡Perfecto! Ya conoces este error típico."
+        },
+        {
+          "id": 13,
+          "respuesta_correcta": "18",
+          "explicacion": "Correcto. 'achtzehn' = 18.",
+          "feedback_motivador": "¡Bien! Ya identificas números en textos."
+        },
+        {
+          "id": 14,
+          "respuesta_correcta": "Ich bin siebzehn Jahre alt und ich komme aus Barcelona.",
+          "explicacion": "Correcto. 'siebzehn' (sin 'en') y estructura completa.",
+          "feedback_motivador": "¡Excelente! Ya traduces frases completas."
+        },
+        {
+          "id": 15,
+          "respuesta_correcta": "Ich bin zwanzig Jahre alt",
+          "explicacion": "Correcto. Forma completa: número + 'Jahre alt'.",
+          "feedback_motivador": "¡Perfecto! Ya dominas la estructura completa."
+        }
+      ]
+    },
+    "puntuacion": {
+      "titulo": "4️⃣ PUNTUACIÓN",
+      "sistema": {
+        "descripcion": "Sistema de puntos estilo Duolingo",
+        "puntos_por_ejercicio": {
+          "facil": 10,
+          "medio": 15,
+          "reto": 20
+        },
+        "penalizacion_errores": "Se resta 2 puntos por cada error en ejercicios fáciles, 3 puntos en medios y 5 puntos en retos",
+        "puntuacion_maxima": 250,
+        "valoraciones": [
+          {
+            "rango": "225-250 puntos",
+            "estrellas": "⭐⭐⭐⭐⭐",
+            "mensaje": "¡Perfecto! Dominas completamente los números del 0 al 20. 🏆"
+          },
+          {
+            "rango": "200-224 puntos",
+            "estrellas": "⭐⭐⭐⭐☆",
+            "mensaje": "¡Excelente! Tienes un muy buen dominio de los números. 🌟"
+          },
+          {
+            "rango": "175-199 puntos",
+            "estrellas": "⭐⭐⭐☆☆",
+            "mensaje": "¡Muy bien! Tienes un buen nivel, sigue practicando. 💪"
+          },
+          {
+            "rango": "150-174 puntos",
+            "estrellas": "⭐⭐☆☆☆",
+            "mensaje": "Bien, pero necesitas repasar algunos números. 📚"
+          },
+          {
+            "rango": "0-149 puntos",
+            "estrellas": "⭐☆☆☆☆",
+            "mensaje": "No te desanimes, repasa la explicación y vuelve a intentarlo. 💪"
+          }
+        ]
+      },
+      "desglose_ejercicios": [
+        {"id": 1, "puntos": 15},
+        {"id": 2, "puntos": 15},
+        {"id": 3, "puntos": 15},
+        {"id": 4, "puntos": 15},
+        {"id": 5, "puntos": 15},
+        {"id": 6, "puntos": 15},
+        {"id": 7, "puntos": 15},
+        {"id": 8, "puntos": 15},
+        {"id": 9, "puntos": 20},
+        {"id": 10, "puntos": 20},
+        {"id": 11, "puntos": 20},
+        {"id": 12, "puntos": 20},
+        {"id": 13, "puntos": 20},
+        {"id": 14, "puntos": 25},
+        {"id": 15, "puntos": 20}
+      ]
+    }
+  }
+}

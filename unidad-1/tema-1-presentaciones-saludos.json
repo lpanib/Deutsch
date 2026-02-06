@@ -1,0 +1,455 @@
+{
+  "unidad": 1,
+  "tema": 1,
+  "titulo": "Presentaciones y saludos básicos",
+  "contenido": {
+    "explicacion": {
+      "titulo": "1️⃣ EXPLICACIÓN",
+      "secciones": [
+        {
+          "subtitulo": "Saludos básicos",
+          "texto": "Los saludos cambian según la hora y la formalidad. Distingue entre formal (Sie) e informal (du).",
+          "ejemplos": [
+            {
+              "aleman": "Guten Morgen!",
+              "traduccion": "¡Buenos días!",
+              "nota": "Mañana hasta mediodía"
+            },
+            {
+              "aleman": "Guten Tag!",
+              "traduccion": "¡Buen día!",
+              "nota": "Mediodía hasta tarde"
+            },
+            {
+              "aleman": "Guten Abend!",
+              "traduccion": "¡Buenas tardes!",
+              "nota": "Tarde/noche (desde ~18:00)"
+            },
+            {
+              "aleman": "Gute Nacht!",
+              "traduccion": "¡Buenas noches!",
+              "nota": "Solo al despedirse antes de dormir"
+            },
+            {
+              "aleman": "Hallo!",
+              "traduccion": "¡Hola!",
+              "nota": "Informal, cualquier hora"
+            }
+          ]
+        },
+        {
+          "subtitulo": "Presentarse",
+          "ejemplos": [
+            "Ich heiße María.",
+            "Mein Name ist Pedro."
+          ],
+          "nota_importante": "Ambas formas son correctas. 'Ich heiße' es más común."
+        },
+        {
+          "subtitulo": "Preguntar el nombre",
+          "ejemplos": [
+            {
+              "aleman": "Wie heißt du?",
+              "traduccion": "¿Cómo te llamas? (informal)"
+            },
+            {
+              "aleman": "Wie heißen Sie?",
+              "traduccion": "¿Cómo se llama usted? (formal)"
+            }
+          ],
+          "errores_tipicos": [
+            {
+              "error": "Usar 'Sie' con amigos",
+              "correccion": "Con amigos usa 'du'",
+              "explicacion": "Sie = formal, du = informal. Con familia/amigos siempre 'du'."
+            },
+            {
+              "error": "Confundir 'heiße' y 'heißen'",
+              "correccion": "Ich heiße (yo), Sie heißen (usted)",
+              "explicacion": "Primera persona: 'heiße'. Formal: 'heißen'."
+            }
+          ]
+        },
+        {
+          "subtitulo": "Origen: Woher kommst du?",
+          "ejemplos": [
+            "Woher kommst du? (informal)",
+            "Woher kommen Sie? (formal)",
+            "Ich komme aus Spanien."
+          ],
+          "nota_importante": "Después de 'aus' NO va artículo: 'aus Spanien', no 'aus dem Spanien'."
+        },
+        {
+          "subtitulo": "Mucho gusto",
+          "ejemplos": [
+            "Freut mich! (común)",
+            "Es freut mich! (más completo)"
+          ]
+        },
+        {
+          "subtitulo": "Errores muy comunes",
+          "errores": [
+            {
+              "error": "Decir 'Guten Nacht'",
+              "correccion": "Es 'Gute Nacht'",
+              "explicacion": "'Nacht' es femenino, por eso 'gut' → 'gute'."
+            },
+            {
+              "error": "Poner artículo después de 'aus'",
+              "correccion": "aus Spanien (sin artículo)",
+              "explicacion": "Países y ciudades NO llevan artículo con 'aus'."
+            },
+            {
+              "error": "Confundir 'du' y 'Sie'",
+              "correccion": "du = informal, Sie = formal",
+              "explicacion": "Con desconocidos o mayores usa 'Sie'."
+            }
+          ]
+        }
+      ]
+    },
+    "ejercicios": {
+      "titulo": "2️⃣ EJERCICIOS INTERACTIVOS",
+      "nivel": "fácil → medio → reto",
+      "ejercicios": [
+        {
+          "id": 1,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "Son las 19:30. ¿Qué saludo es correcto?",
+          "opciones": [
+            "Guten Morgen",
+            "Guten Tag",
+            "Guten Abend",
+            "Gute Nacht"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 15
+        },
+        {
+          "id": 2,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la forma CORRECTA?",
+          "opciones": [
+            "Ich heißen Ana",
+            "Ich heiße Ana",
+            "Ich heißt Ana",
+            "Du heiße Ana"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 3,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene un ERROR?",
+          "opciones": [
+            "Ich komme aus Spanien",
+            "Ich komme aus dem Spanien",
+            "Ich komme aus Madrid",
+            "Ich komme aus Deutschland"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 4,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "Hablas con un desconocido de 50 años. ¿Qué usas?",
+          "opciones": [
+            "Wie heißt du?",
+            "Wie heißen Sie?",
+            "Wie heiße ich?",
+            "Wie heißen wir?"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 5,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "ES → DE",
+          "texto": "¿Cómo te llamas?",
+          "respuesta_correcta": "Wie heißt du?",
+          "puntos": 15
+        },
+        {
+          "id": 6,
+          "tipo": "ordenar_palabras",
+          "nivel": "medio",
+          "palabras": ["heiße", "Ich", "María", "und", "komme", "aus", "Madrid"],
+          "respuesta_correcta": "Ich heiße María und komme aus Madrid",
+          "puntos": 15
+        },
+        {
+          "id": 7,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la diferencia entre estas dos frases?\n1. Wie heißt du?\n2. Wie heißen Sie?",
+          "opciones": [
+            "La primera es formal, la segunda informal",
+            "La primera es informal, la segunda formal",
+            "No hay diferencia",
+            "La primera es plural, la segunda singular"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 8,
+          "tipo": "completar_huecos",
+          "nivel": "medio",
+          "texto": "_____ heißen Sie?",
+          "opciones": [
+            "Wie",
+            "Wo",
+            "Was",
+            "Woher"
+          ],
+          "respuesta_correcta": 0,
+          "puntos": 15
+        },
+        {
+          "id": 9,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál de estas frases tiene un error típico de hispanohablante?",
+          "opciones": [
+            "Ich komme aus Spanien",
+            "Ich komme aus dem Spanien",
+            "Ich komme aus Madrid",
+            "Ich komme aus Deutschland"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 10,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "Hola, me llamo Carlos y vengo de Barcelona.",
+          "respuesta_correcta": "Hallo, ich heiße Carlos und ich komme aus Barcelona.",
+          "respuestas_alternativas": ["Hallo, mein Name ist Carlos und ich komme aus Barcelona."],
+          "puntos": 20
+        },
+        {
+          "id": 11,
+          "tipo": "comprension_lectora",
+          "nivel": "reto",
+          "texto": "Guten Tag! Ich heiße Anna Müller. Ich komme aus Österreich. Wie heißen Sie?",
+          "pregunta": "¿Qué nivel de formalidad usa Anna?",
+          "opciones": [
+            "Informal (du)",
+            "Formal (Sie)",
+            "No se puede saber",
+            "Ambos"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 12,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es la forma CORRECTA de despedirse antes de ir a dormir?",
+          "opciones": [
+            "Guten Abend",
+            "Gute Nacht",
+            "Guten Nacht",
+            "Guten Tag"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 13,
+          "tipo": "ordenar_palabras",
+          "nivel": "reto",
+          "palabras": ["komme", "Ich", "aus", "Berlin", "und", "heiße", "Thomas"],
+          "respuesta_correcta": "Ich heiße Thomas und komme aus Berlin",
+          "puntos": 20
+        },
+        {
+          "id": 14,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "DE → ES",
+          "texto": "Freut mich! Ich heiße Laura und komme aus Madrid. Woher kommst du?",
+          "respuesta_correcta": "¡Mucho gusto! Me llamo Laura y vengo de Madrid. ¿De dónde eres?",
+          "puntos": 25
+        },
+        {
+          "id": 15,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "Contexto: Hablas con tu mejor amigo. ¿Cuál es la forma correcta?",
+          "opciones": [
+            "Wie heißen Sie?",
+            "Wie heißt du?",
+            "Wie heiße ich?",
+            "Wie heißen wir?"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        }
+      ]
+    },
+    "correccion": {
+      "titulo": "3️⃣ CORRECCIÓN Y FEEDBACK",
+      "ejercicios": [
+        {
+          "id": 1,
+          "respuesta_correcta": "Guten Abend",
+          "explicacion": "Correcto. A las 19:30 es tarde/noche, usa 'Guten Abend'.",
+          "feedback_motivador": "¡Bien! Ya distingues los saludos por hora."
+        },
+        {
+          "id": 2,
+          "respuesta_correcta": "Ich heiße Ana",
+          "explicacion": "Correcto. Primera persona: 'Ich heiße'.",
+          "feedback_motivador": "¡Perfecto! Ya dominas la conjugación."
+        },
+        {
+          "id": 3,
+          "respuesta_correcta": "Ich komme aus dem Spanien",
+          "explicacion": "Correcto. Error: después de 'aus' NO va artículo.",
+          "feedback_motivador": "¡Bien detectado! Recuerda: 'aus Spanien', sin artículo."
+        },
+        {
+          "id": 4,
+          "respuesta_correcta": "Wie heißen Sie?",
+          "explicacion": "Correcto. Con desconocidos usa 'Sie' (formal).",
+          "feedback_motivador": "¡Perfecto! Ya distingues formal/informal."
+        },
+        {
+          "id": 5,
+          "respuesta_correcta": "Wie heißt du?",
+          "explicacion": "Correcto. '¿Cómo te llamas?' = informal.",
+          "feedback_motivador": "¡Bien! Ya traduces correctamente."
+        },
+        {
+          "id": 6,
+          "respuesta_correcta": "Ich heiße María und komme aus Madrid",
+          "explicacion": "Correcto. Orden: sujeto + verbo + complemento.",
+          "feedback_motivador": "¡Excelente! Ya ordenas frases completas."
+        },
+        {
+          "id": 7,
+          "respuesta_correcta": "La primera es informal, la segunda formal",
+          "explicacion": "Correcto. 'du' = informal, 'Sie' = formal.",
+          "feedback_motivador": "¡Perfecto! Ya entiendes la diferencia."
+        },
+        {
+          "id": 8,
+          "respuesta_correcta": "Wie",
+          "explicacion": "Correcto. 'Wie' = cómo. 'Wo' = dónde, 'Was' = qué.",
+          "feedback_motivador": "¡Bien! Ya conoces las palabras interrogativas."
+        },
+        {
+          "id": 9,
+          "respuesta_correcta": "Ich komme aus dem Spanien",
+          "explicacion": "Correcto. Error típico: poner artículo después de 'aus'.",
+          "feedback_motivador": "¡Excelente detección! Error muy común: 'aus Spanien', sin artículo."
+        },
+        {
+          "id": 10,
+          "respuesta_correcta": "Hallo, ich heiße Carlos und ich komme aus Barcelona.",
+          "explicacion": "Correcto. 'und' = y. Orden correcto.",
+          "feedback_motivador": "¡Perfecto! Ya traduces frases completas."
+        },
+        {
+          "id": 11,
+          "respuesta_correcta": "Formal (Sie)",
+          "explicacion": "Correcto. Usa 'Wie heißen Sie?', por tanto es formal.",
+          "feedback_motivador": "¡Bien! Ya identificas el nivel de formalidad."
+        },
+        {
+          "id": 12,
+          "respuesta_correcta": "Gute Nacht",
+          "explicacion": "Correcto. 'Gute Nacht' (sin 'n' en 'Gute') para despedirse antes de dormir.",
+          "feedback_motivador": "¡Perfecto! Ya conoces este error común."
+        },
+        {
+          "id": 13,
+          "respuesta_correcta": "Ich heiße Thomas und komme aus Berlin",
+          "explicacion": "Correcto. Orden: presentación + origen.",
+          "feedback_motivador": "¡Excelente! Ya ordenas frases complejas."
+        },
+        {
+          "id": 14,
+          "respuesta_correcta": "¡Mucho gusto! Me llamo Laura y vengo de Madrid. ¿De dónde eres?",
+          "explicacion": "Correcto. 'Freut mich' = mucho gusto. 'Woher kommst du?' = ¿De dónde eres?",
+          "feedback_motivador": "¡Increíble! Ya traduces diálogos completos."
+        },
+        {
+          "id": 15,
+          "respuesta_correcta": "Wie heißt du?",
+          "explicacion": "Correcto. Con amigos siempre 'du' (informal).",
+          "feedback_motivador": "¡Perfecto! Ya aplicas el contexto correctamente."
+        }
+      ]
+    },
+    "puntuacion": {
+      "titulo": "4️⃣ PUNTUACIÓN",
+      "sistema": {
+        "descripcion": "Sistema de puntos estilo Duolingo",
+        "puntos_por_ejercicio": {
+          "facil": 10,
+          "medio": 15,
+          "reto": 20
+        },
+        "penalizacion_errores": "Se resta 2 puntos por cada error en ejercicios fáciles, 3 puntos en medios y 5 puntos en retos",
+        "puntuacion_maxima": 250,
+        "valoraciones": [
+          {
+            "rango": "225-250 puntos",
+            "estrellas": "⭐⭐⭐⭐⭐",
+            "mensaje": "¡Perfecto! Dominas completamente este tema. 🏆"
+          },
+          {
+            "rango": "200-224 puntos",
+            "estrellas": "⭐⭐⭐⭐☆",
+            "mensaje": "¡Excelente! Tienes un muy buen dominio del tema. 🌟"
+          },
+          {
+            "rango": "175-199 puntos",
+            "estrellas": "⭐⭐⭐☆☆",
+            "mensaje": "¡Muy bien! Tienes un buen nivel, sigue practicando. 💪"
+          },
+          {
+            "rango": "150-174 puntos",
+            "estrellas": "⭐⭐☆☆☆",
+            "mensaje": "Bien, pero necesitas repasar algunos conceptos. 📚"
+          },
+          {
+            "rango": "0-149 puntos",
+            "estrellas": "⭐☆☆☆☆",
+            "mensaje": "No te desanimes, repasa la explicación y vuelve a intentarlo. 💪"
+          }
+        ]
+      },
+      "desglose_ejercicios": [
+        {"id": 1, "puntos": 15},
+        {"id": 2, "puntos": 15},
+        {"id": 3, "puntos": 15},
+        {"id": 4, "puntos": 15},
+        {"id": 5, "puntos": 15},
+        {"id": 6, "puntos": 15},
+        {"id": 7, "puntos": 15},
+        {"id": 8, "puntos": 15},
+        {"id": 9, "puntos": 20},
+        {"id": 10, "puntos": 20},
+        {"id": 11, "puntos": 20},
+        {"id": 12, "puntos": 20},
+        {"id": 13, "puntos": 20},
+        {"id": 14, "puntos": 25},
+        {"id": 15, "puntos": 20}
+      ]
+    }
+  }
+}

@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alemán A1 - Aplicación de Aprendizaje</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .navigation {
+            background: #f8f9fa;
+            padding: 20px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-btn {
+            padding: 12px 24px;
+            background: white;
+            border: 2px solid #667eea;
+            color: #667eea;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 0.95em;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .nav-btn.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .tema-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .tema-header h2 {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .tema-header .unidad-tema {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .seccion {
+            margin-bottom: 50px;
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+        }
+
+        .seccion-titulo {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .seccion-titulo::before {
+            content: "📚";
+            font-size: 1.2em;
+        }
+
+        .subtitulo {
+            font-size: 1.4em;
+            color: #764ba2;
+            margin: 25px 0 15px 0;
+            font-weight: 600;
+        }
+
+        .texto-explicacion {
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-size: 1.05em;
+        }
+
+        .ejemplo {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .ejemplo-aleman {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .ejemplo-traduccion {
+            color: #666;
+            font-style: italic;
+        }
+
+        .ejemplo-nota {
+            color: #888;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+
+        .error-tipico {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .error-titulo {
+            font-weight: 600;
+            color: #856404;
+            margin-bottom: 5px;
+        }
+
+        .ejercicios-container {
+            display: grid;
+            gap: 20px;
+        }
+
+        .ejercicio {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s;
+        }
+
+        .ejercicio:hover {
+            border-color: #667eea;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .ejercicio-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .ejercicio-numero {
+            background: #667eea;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        .ejercicio-nivel {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .nivel-facil {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .nivel-medio {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .nivel-reto {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .ejercicio-pregunta {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .opciones {
+            display: grid;
+            gap: 10px;
+        }
+
+        .opcion {
+            padding: 15px;
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 1em;
+        }
+
+        .opcion:hover {
+            background: #e9ecef;
+            border-color: #667eea;
+        }
+
+        .opcion.correcta {
+            background: #d4edda;
+            border-color: #28a745;
+            color: #155724;
+        }
+
+        .opcion.incorrecta {
+            background: #f8d7da;
+            border-color: #dc3545;
+            color: #721c24;
+        }
+
+        .input-texto {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 1em;
+            margin-top: 10px;
+        }
+
+        .input-texto:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .btn-verificar {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: all 0.3s;
+        }
+
+        .btn-verificar:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .feedback {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            display: none;
+        }
+
+        .feedback.correcto {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            color: #155724;
+        }
+
+        .feedback.incorrecto {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            color: #721c24;
+        }
+
+        .feedback-titulo {
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .puntuacion-container {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .puntuacion-titulo {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+
+        .puntuacion-actual {
+            font-size: 3em;
+            font-weight: 700;
+            margin: 20px 0;
+        }
+
+        .puntuacion-maxima {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .estrellas {
+            font-size: 3em;
+            margin: 20px 0;
+        }
+
+        .lista-contenidos {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .lista-contenidos li {
+            padding: 10px;
+            margin: 5px 0;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .tabla-conjugacion {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .tabla-conjugacion th {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .tabla-conjugacion td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .tabla-conjugacion tr:hover {
+            background: #f8f9fa;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            font-size: 1.2em;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .nav-buttons {
+                flex-direction: column;
+            }
+
+            .nav-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🇩🇪 Alemán A1</h1>
+            <p>Aplicación de Aprendizaje - Currículo EOI | Momente A1</p>
+        </div>
+
+        <div class="navigation">
+            <div class="nav-buttons" id="navButtons">
+                <!-- Los botones se generarán dinámicamente -->
+            </div>
+        </div>
+
+        <div class="content" id="content">
+            <div class="loading">
+                Cargando contenido...
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Lista de temas disponibles
+        const temas = [
+            { unidad: 1, tema: 1, archivo: 'unidad-1/tema-1-presentaciones-saludos.json', titulo: 'Presentaciones y saludos básicos' },
+            { unidad: 1, tema: 2, archivo: 'unidad-1/tema-2-alfabeto-pronunciacion.json', titulo: 'Alfabeto y pronunciación' },
+            { unidad: 1, tema: 3, archivo: 'unidad-1/tema-3-numeros-0-20.json', titulo: 'Números 0-20' },
+            { unidad: 1, tema: 4, archivo: 'unidad-1/tema-4-verbo-sein.json', titulo: 'Verbo sein' },
+            { unidad: 1, tema: 5, archivo: 'unidad-1/tema-5-articulos-definidos-indefinidos.json', titulo: 'Artículos' }
+        ];
+
+        let temaActual = null;
+        let puntuacionTotal = 0;
+        let respuestasUsuario = {};
+
+        // Generar botones de navegación
+        function generarNavegacion() {
+            const navButtons = document.getElementById('navButtons');
+            temas.forEach((tema, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'nav-btn';
+                btn.textContent = `U${tema.unidad} T${tema.tema}: ${tema.titulo}`;
+                btn.onclick = () => cargarTema(index);
+                if (index === 0) btn.classList.add('active');
+                navButtons.appendChild(btn);
+            });
+        }
+
+        // Cargar tema
+        async function cargarTema(index) {
+            const tema = temas[index];
+            const content = document.getElementById('content');
+            content.innerHTML = '<div class="loading">Cargando contenido...</div>';
+
+            // Actualizar botón activo
+            document.querySelectorAll('.nav-btn').forEach((btn, i) => {
+                btn.classList.toggle('active', i === index);
+            });
+
+            try {
+                const response = await fetch(tema.archivo);
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                temaActual = await response.json();
+                puntuacionTotal = 0;
+                respuestasUsuario = {};
+                mostrarTema();
+            } catch (error) {
+                content.innerHTML = `
+                    <div class="loading" style="color: red;">
+                        <h3>Error al cargar el tema</h3>
+                        <p>${error.message}</p>
+                        <p style="margin-top: 20px; font-size: 0.9em; color: #666;">
+                            <strong>Nota:</strong> Si estás abriendo el archivo directamente desde el explorador de archivos, 
+                            es posible que necesites usar un servidor local debido a las políticas de CORS del navegador.<br><br>
+                            <strong>Soluciones:</strong><br>
+                            1. Usa un servidor local (por ejemplo, con Python: <code>python -m http.server 8000</code>)<br>
+                            2. O abre el archivo desde un servidor web local
+                        </p>
+                    </div>`;
+            }
+        }
+
+        // Mostrar contenido del tema
+        function mostrarTema() {
+            const content = document.getElementById('content');
+            const tema = temaActual.contenido;
+
+            let html = `
+                <div class="tema-header">
+                    <h2>${temaActual.titulo}</h2>
+                    <div class="unidad-tema">Unidad ${temaActual.unidad} - Tema ${temaActual.tema}</div>
+                </div>
+            `;
+
+            // EXPLICACIÓN
+            html += '<div class="seccion">';
+            html += '<div class="seccion-titulo">1️⃣ EXPLICACIÓN</div>';
+            
+            tema.explicacion.secciones.forEach(seccion => {
+                if (seccion.subtitulo) {
+                    html += `<div class="subtitulo">${seccion.subtitulo}</div>`;
+                }
+                if (seccion.texto) {
+                    html += `<div class="texto-explicacion">${seccion.texto}</div>`;
+                }
+                
+                // Ejemplos
+                if (seccion.ejemplos) {
+                    seccion.ejemplos.forEach(ej => {
+                        html += '<div class="ejemplo">';
+                        if (ej.aleman) html += `<div class="ejemplo-aleman">${ej.aleman}</div>`;
+                        if (ej.traduccion) html += `<div class="ejemplo-traduccion">${ej.traduccion}</div>`;
+                        if (ej.nota) html += `<div class="ejemplo-nota">💡 ${ej.nota}</div>`;
+                        html += '</div>';
+                    });
+                }
+
+                // Gramática
+                if (seccion.gramatica) {
+                    if (seccion.gramatica.estructura) {
+                        html += `<div class="ejemplo"><strong>Estructura:</strong> ${seccion.gramatica.estructura}</div>`;
+                    }
+                    if (seccion.gramatica.ejemplos) {
+                        seccion.gramatica.ejemplos.forEach(ej => {
+                            html += `<div class="ejemplo">${ej}</div>`;
+                        });
+                    }
+                    if (seccion.gramatica.formal) {
+                        html += `<div class="ejemplo"><strong>Formal:</strong> ${seccion.gramatica.formal.pregunta || seccion.gramatica.pregunta_formal || ''} - ${seccion.gramatica.formal.traduccion || ''}</div>`;
+                    }
+                    if (seccion.gramatica.informal) {
+                        html += `<div class="ejemplo"><strong>Informal:</strong> ${seccion.gramatica.informal.pregunta || seccion.gramatica.pregunta_informal || ''} - ${seccion.gramatica.informal.traduccion || ''}</div>`;
+                    }
+                    if (seccion.gramatica.respuesta) {
+                        html += `<div class="ejemplo"><strong>Respuesta:</strong> ${seccion.gramatica.respuesta}</div>`;
+                    }
+                    if (seccion.gramatica.ejemplos && Array.isArray(seccion.gramatica.ejemplos)) {
+                        seccion.gramatica.ejemplos.forEach(ej => {
+                            html += `<div class="ejemplo">${ej}</div>`;
+                        });
+                    }
+                }
+
+                // Conjugación
+                if (seccion.conjugacion) {
+                    html += '<table class="tabla-conjugacion">';
+                    html += '<tr><th>Persona</th><th>Conjugación</th><th>Traducción</th><th>Ejemplos</th></tr>';
+                    seccion.conjugacion.forEach(conj => {
+                        html += `<tr>
+                            <td><strong>${conj.persona}</strong></td>
+                            <td>${conj.conjugacion}</td>
+                            <td>${conj.traduccion}</td>
+                            <td>${conj.ejemplos ? conj.ejemplos.join(', ') : ''}</td>
+                        </tr>`;
+                    });
+                    html += '</table>';
+                }
+
+                // Errores típicos
+                if (seccion.errores_tipicos || seccion.errores) {
+                    const errores = seccion.errores_tipicos || seccion.errores;
+                    errores.forEach(error => {
+                        html += '<div class="error-tipico">';
+                        html += `<div class="error-titulo">❌ Error: ${error.error}</div>`;
+                        html += `<div><strong>✓ Corrección:</strong> ${error.correccion}</div>`;
+                        if (error.explicacion) {
+                            html += `<div class="ejemplo-nota">${error.explicacion}</div>`;
+                        }
+                        html += '</div>';
+                    });
+                }
+
+                // Trucos mnemotécnicos
+                if (seccion.truco_mnemonico || seccion.truco) {
+                    html += `<div class="ejemplo" style="background: #e7f3ff; border-left-color: #2196F3;">
+                        <strong>💡 Truco:</strong> ${seccion.truco_mnemonico || seccion.truco}
+                    </div>`;
+                }
+
+                // Comparación
+                if (seccion.comparacion) {
+                    html += `<div class="ejemplo" style="background: #f0f9ff; border-left-color: #0ea5e9;">
+                        <strong>🔍 Comparación:</strong> ${seccion.comparacion}
+                    </div>`;
+                }
+
+                // Nota importante
+                if (seccion.nota_importante || seccion.nota) {
+                    html += `<div class="ejemplo" style="background: #fef3c7; border-left-color: #f59e0b;">
+                        <strong>⚠️ Importante:</strong> ${seccion.nota_importante || seccion.nota}
+                    </div>`;
+                }
+            });
+            html += '</div>';
+
+            // EJERCICIOS
+            html += '<div class="seccion">';
+            html += '<div class="seccion-titulo">2️⃣ EJERCICIOS INTERACTIVOS</div>';
+            html += '<div class="ejercicios-container">';
+
+            tema.ejercicios.ejercicios.forEach((ejercicio, index) => {
+                html += generarEjercicio(ejercicio, index);
+            });
+
+            html += '</div></div>';
+
+            // CORRECCIÓN (se mostrará después de responder)
+            html += '<div class="seccion" id="correccionSection" style="display: none;">';
+            html += '<div class="seccion-titulo">3️⃣ CORRECCIÓN Y FEEDBACK</div>';
+            html += '<div id="correccionContent"></div>';
+            html += '</div>';
+
+            // PUNTUACIÓN
+            html += generarPuntuacion();
+
+            content.innerHTML = html;
+        }
+
+        // Generar ejercicio
+        function generarEjercicio(ejercicio, index) {
+            let html = `<div class="ejercicio" id="ejercicio-${ejercicio.id}">`;
+            html += '<div class="ejercicio-header">';
+            html += `<div class="ejercicio-numero">${ejercicio.id}</div>`;
+            html += `<div class="ejercicio-nivel nivel-${ejercicio.nivel.replace('á', 'a').replace('é', 'e')}">${ejercicio.nivel.toUpperCase()}</div>`;
+            html += '</div>';
+
+            html += `<div class="ejercicio-pregunta">${ejercicio.pregunta || ejercicio.texto || ''}</div>`;
+
+            if (ejercicio.tipo === 'eleccion_multiple') {
+                ejercicio.opciones.forEach((opcion, i) => {
+                    html += `<div class="opcion" onclick="seleccionarOpcion(${ejercicio.id}, ${i}, ${ejercicio.respuesta_correcta})">${opcion}</div>`;
+                });
+            } else if (ejercicio.tipo === 'completar_huecos') {
+                html += `<div class="ejemplo">${ejercicio.texto}</div>`;
+                html += '<div class="opciones">';
+                ejercicio.opciones.forEach((opcion, i) => {
+                    html += `<div class="opcion" onclick="seleccionarOpcion(${ejercicio.id}, ${i}, ${ejercicio.respuesta_correcta})">${opcion}</div>`;
+                });
+                html += '</div>';
+            } else if (ejercicio.tipo === 'traduccion') {
+                html += `<div class="ejemplo"><strong>${ejercicio.direccion}:</strong> ${ejercicio.texto}</div>`;
+                html += `<input type="text" class="input-texto" id="input-${ejercicio.id}" placeholder="Escribe tu respuesta aquí...">`;
+                html += `<button class="btn-verificar" onclick="verificarTraduccion(${ejercicio.id})">Verificar</button>`;
+            } else if (ejercicio.tipo === 'ordenar_palabras') {
+                html += `<div class="ejemplo">Ordena las palabras: ${ejercicio.palabras.join(', ')}</div>`;
+                html += `<input type="text" class="input-texto" id="input-${ejercicio.id}" placeholder="Escribe las palabras en orden...">`;
+                html += `<button class="btn-verificar" onclick="verificarOrden(${ejercicio.id})">Verificar</button>`;
+            } else if (ejercicio.tipo === 'comprension_lectora') {
+                html += `<div class="ejemplo"><strong>Texto:</strong> ${ejercicio.texto}</div>`;
+                html += `<div class="ejercicio-pregunta">${ejercicio.pregunta}</div>`;
+                ejercicio.opciones.forEach((opcion, i) => {
+                    html += `<div class="opcion" onclick="seleccionarOpcion(${ejercicio.id}, ${i}, ${ejercicio.respuesta_correcta})">${opcion}</div>`;
+                });
+            }
+
+            html += '</div>';
+            return html;
+        }
+
+        // Seleccionar opción
+        function seleccionarOpcion(ejercicioId, opcionIndex, respuestaCorrecta) {
+            const ejercicio = temaActual.contenido.ejercicios.ejercicios.find(e => e.id === ejercicioId);
+            if (!ejercicio) return;
+
+            const opciones = document.querySelectorAll(`#ejercicio-${ejercicioId} .opcion`);
+            opciones.forEach((op, i) => {
+                op.classList.remove('correcta', 'incorrecta');
+                if (i === respuestaCorrecta) {
+                    op.classList.add('correcta');
+                } else if (i === opcionIndex) {
+                    op.classList.add('incorrecta');
+                }
+            });
+
+            // Guardar respuesta
+            respuestasUsuario[ejercicioId] = {
+                correcta: opcionIndex === respuestaCorrecta,
+                puntos: opcionIndex === respuestaCorrecta ? ejercicio.puntos : 0
+            };
+
+            if (opcionIndex === respuestaCorrecta) {
+                puntuacionTotal += ejercicio.puntos;
+            }
+
+            actualizarPuntuacion();
+            mostrarCorreccion();
+        }
+
+        // Verificar traducción
+        function verificarTraduccion(ejercicioId) {
+            const ejercicio = temaActual.contenido.ejercicios.ejercicios.find(e => e.id === ejercicioId);
+            const input = document.getElementById(`input-${ejercicioId}`);
+            const respuesta = input.value.trim();
+
+            const correcta = respuesta.toLowerCase() === ejercicio.respuesta_correcta.toLowerCase() ||
+                (ejercicio.respuestas_alternativas && ejercicio.respuestas_alternativas.some(alt => 
+                    respuesta.toLowerCase() === alt.toLowerCase()));
+
+            input.style.borderColor = correcta ? '#28a745' : '#dc3545';
+            input.style.background = correcta ? '#d4edda' : '#f8d7da';
+
+            respuestasUsuario[ejercicioId] = {
+                correcta: correcta,
+                puntos: correcta ? ejercicio.puntos : 0
+            };
+
+            if (correcta) {
+                puntuacionTotal += ejercicio.puntos;
+            }
+
+            actualizarPuntuacion();
+            mostrarCorreccion();
+        }
+
+        // Verificar orden
+        function verificarOrden(ejercicioId) {
+            const ejercicio = temaActual.contenido.ejercicios.ejercicios.find(e => e.id === ejercicioId);
+            const input = document.getElementById(`input-${ejercicioId}`);
+            const respuesta = input.value.trim();
+
+            const correcta = respuesta.toLowerCase() === ejercicio.respuesta_correcta.toLowerCase();
+
+            input.style.borderColor = correcta ? '#28a745' : '#dc3545';
+            input.style.background = correcta ? '#d4edda' : '#f8d7da';
+
+            respuestasUsuario[ejercicioId] = {
+                correcta: correcta,
+                puntos: correcta ? ejercicio.puntos : 0
+            };
+
+            if (correcta) {
+                puntuacionTotal += ejercicio.puntos;
+            }
+
+            actualizarPuntuacion();
+            mostrarCorreccion();
+        }
+
+        // Mostrar corrección
+        function mostrarCorreccion() {
+            const correccionSection = document.getElementById('correccionSection');
+            const correccionContent = document.getElementById('correccionContent');
+            
+            if (!correccionSection || !correccionContent) return;
+
+            let html = '';
+            temaActual.contenido.correccion.ejercicios.forEach(corr => {
+                const respuesta = respuestasUsuario[corr.id];
+                if (respuesta) {
+                    html += '<div class="ejercicio">';
+                    html += `<div class="ejercicio-header">`;
+                    html += `<div class="ejercicio-numero">${corr.id}</div>`;
+                    html += `<div class="ejercicio-nivel ${respuesta.correcta ? 'nivel-facil' : 'nivel-reto'}">${respuesta.correcta ? '✓ CORRECTO' : '✗ INCORRECTO'}</div>`;
+                    html += '</div>';
+                    html += `<div class="feedback ${respuesta.correcta ? 'correcto' : 'incorrecto'}">`;
+                    html += `<div class="feedback-titulo">${corr.explicacion}</div>`;
+                    if (corr.feedback_motivador) {
+                        html += `<div>${corr.feedback_motivador}</div>`;
+                    }
+                    if (corr.error_tipico && !respuesta.correcta) {
+                        html += `<div style="margin-top: 10px; font-weight: 600;">${corr.error_tipico}</div>`;
+                    }
+                    html += '</div>';
+                    html += '</div>';
+                }
+            });
+
+            correccionContent.innerHTML = html;
+            correccionSection.style.display = 'block';
+        }
+
+        // Generar puntuación
+        function generarPuntuacion() {
+            const maxPuntos = temaActual.contenido.puntuacion.sistema.puntuacion_maxima;
+            const valoraciones = temaActual.contenido.puntuacion.sistema.valoraciones;
+
+            let html = '<div class="puntuacion-container">';
+            html += '<div class="puntuacion-titulo">4️⃣ PUNTUACIÓN</div>';
+            html += `<div class="puntuacion-actual" id="puntuacionActual">0</div>`;
+            html += `<div class="puntuacion-maxima">de ${maxPuntos} puntos</div>`;
+            html += '<div class="estrellas" id="estrellas">☆☆☆☆☆</div>';
+            html += '<div id="mensajePuntuacion"></div>';
+            html += '</div>';
+
+            return html;
+        }
+
+        // Actualizar puntuación
+        function actualizarPuntuacion() {
+            const puntuacionEl = document.getElementById('puntuacionActual');
+            const estrellasEl = document.getElementById('estrellas');
+            const mensajeEl = document.getElementById('mensajePuntuacion');
+
+            if (!puntuacionEl) return;
+
+            puntuacionEl.textContent = puntuacionTotal;
+
+            const maxPuntos = temaActual.contenido.puntuacion.sistema.puntuacion_maxima;
+            const valoraciones = temaActual.contenido.puntuacion.sistema.valoraciones;
+
+            const valoracion = valoraciones.find(v => {
+                const [min, max] = v.rango.split('-').map(n => parseInt(n));
+                return puntuacionTotal >= min && puntuacionTotal <= max;
+            }) || valoraciones[valoraciones.length - 1];
+
+            if (estrellasEl) {
+                estrellasEl.textContent = valoracion.estrellas;
+            }
+
+            if (mensajeEl) {
+                mensajeEl.textContent = valoracion.mensaje;
+                mensajeEl.style.marginTop = '15px';
+                mensajeEl.style.fontSize = '1.2em';
+            }
+        }
+
+        // Inicializar
+        generarNavegacion();
+        cargarTema(0);
+    </script>
+</body>
+</html>
+

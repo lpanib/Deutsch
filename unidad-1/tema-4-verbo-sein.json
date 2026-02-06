@@ -1,0 +1,409 @@
+{
+  "unidad": 1,
+  "tema": 4,
+  "titulo": "El verbo 'sein' (ser/estar)",
+  "contenido": {
+    "explicacion": {
+      "titulo": "1️⃣ EXPLICACIÓN",
+      "secciones": [
+        {
+          "subtitulo": "Conjugación de 'sein'",
+          "ejemplos": [
+            "ich bin (yo soy/estoy)",
+            "du bist (tú eres/estás)",
+            "er/sie/es ist (él/ella es/está)",
+            "wir sind (nosotros somos/estamos)",
+            "ihr seid (vosotros sois/estáis)",
+            "sie/Sie sind (ellos/ustedes son/están)"
+          ],
+          "nota_importante": "Es irregular. Memorízalo completo."
+        },
+        {
+          "subtitulo": "Usos",
+          "ejemplos": [
+            "Ich bin Lehrer. (profesión - sin artículo)",
+            "Ich bin müde. (estado)",
+            "Ich bin hier. (ubicación)",
+            "Ich bin zwanzig Jahre alt. (edad)"
+          ],
+          "nota_importante": "En alemán NO hay diferencia entre 'ser' y 'estar'. Usa 'sein' para ambos."
+        },
+        {
+          "subtitulo": "Preguntas",
+          "ejemplos": [
+            "Bist du müde? (¿Estás cansado?)",
+            "Ist sie Lehrerin? (¿Es ella profesora?)"
+          ],
+          "nota_importante": "En preguntas, el verbo va primero."
+        },
+        {
+          "subtitulo": "Negaciones",
+          "ejemplos": [
+            "Ich bin nicht müde. (No estoy cansado)",
+            "Du bist nicht Lehrer. (No eres profesor)"
+          ],
+          "nota_importante": "'nicht' va después del verbo 'sein'."
+        },
+        {
+          "subtitulo": "Errores muy comunes",
+          "errores": [
+            {
+              "error": "Usar artículo con profesiones",
+              "correccion": "Ich bin Lehrer (sin 'ein')",
+              "explicacion": "Con profesiones NO se usa artículo indefinido."
+            },
+            {
+              "error": "Confundir 'bist' y 'ist'",
+              "correccion": "du bist, er/sie/es ist",
+              "explicacion": "'bist' es para 'du', 'ist' es para tercera persona."
+            },
+            {
+              "error": "Olvidar 'nicht' en negaciones",
+              "correccion": "Siempre usa 'nicht' después del verbo",
+              "explicacion": "La negación es 'nicht', no 'no'."
+            }
+          ]
+        }
+      ]
+    },
+    "ejercicios": {
+      "titulo": "2️⃣ EJERCICIOS INTERACTIVOS",
+      "nivel": "fácil → medio → reto",
+      "ejercicios": [
+        {
+          "id": 1,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene un ERROR típico?",
+          "opciones": [
+            "Ich bin Lehrer",
+            "Ich bin ein Lehrer",
+            "Du bist Student",
+            "Sie ist Ärztin"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 2,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la forma CORRECTA para 'du'?",
+          "opciones": [
+            "du bin",
+            "du bist",
+            "du ist",
+            "du sind"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 3,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene un ERROR?",
+          "opciones": [
+            "Ich bin nicht müde",
+            "Ich nicht bin müde",
+            "Ich bin müde nicht",
+            "Nicht ich bin müde"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 4,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "ES → DE",
+          "texto": "¿Estás cansado?",
+          "respuesta_correcta": "Bist du müde?",
+          "puntos": 15
+        },
+        {
+          "id": 5,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "DE → ES",
+          "texto": "Sie ist hier.",
+          "respuesta_correcta": "Ella está aquí.",
+          "respuestas_alternativas": ["Está aquí."],
+          "puntos": 15
+        },
+        {
+          "id": 6,
+          "tipo": "ordenar_palabras",
+          "nivel": "medio",
+          "palabras": ["bin", "Ich", "nicht", "müde"],
+          "respuesta_correcta": "Ich bin nicht müde",
+          "puntos": 15
+        },
+        {
+          "id": 7,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la diferencia entre 'bist' y 'ist'?",
+          "opciones": [
+            "No hay diferencia",
+            "'bist' es para 'du', 'ist' es para tercera persona",
+            "'bist' es formal, 'ist' es informal",
+            "'bist' es plural, 'ist' es singular"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 8,
+          "tipo": "comprension_lectora",
+          "nivel": "medio",
+          "texto": "Ich bin Anna. Ich bin Studentin. Ich bin nicht müde.",
+          "pregunta": "¿Qué es Anna?",
+          "opciones": [
+            "Lehrerin",
+            "Studentin",
+            "Ärztin",
+            "No se dice"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 9,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál contiene DOS errores típicos?",
+          "opciones": [
+            "Ich bin ein Lehrer und bin müde",
+            "Ich bin Lehrer und bin nicht müde",
+            "Ich bin ein Lehrer und nicht bin müde",
+            "Ich bin Lehrer und bin müde"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 20
+        },
+        {
+          "id": 10,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "No estoy cansado.",
+          "respuesta_correcta": "Ich bin nicht müde.",
+          "puntos": 20
+        },
+        {
+          "id": 11,
+          "tipo": "ordenar_palabras",
+          "nivel": "reto",
+          "palabras": ["du", "Bist", "Lehrer", "?"],
+          "respuesta_correcta": "Bist du Lehrer?",
+          "puntos": 20
+        },
+        {
+          "id": 12,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es el ERROR más común con profesiones?",
+          "opciones": [
+            "Usar artículo definido",
+            "Usar artículo indefinido",
+            "Olvidar el verbo",
+            "Usar plural"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 13,
+          "tipo": "comprension_lectora",
+          "nivel": "reto",
+          "texto": "Hallo! Ich bin Thomas. Ich bin Lehrer. Ich bin nicht müde. Ich bin hier.",
+          "pregunta": "¿Cuántas veces usa Thomas 'bin'?",
+          "opciones": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 20
+        },
+        {
+          "id": 14,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "¿Eres profesor? No, no estoy cansado.",
+          "respuesta_correcta": "Bist du Lehrer? Nein, ich bin nicht müde.",
+          "puntos": 25
+        },
+        {
+          "id": 15,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es la forma CORRECTA completa?",
+          "opciones": [
+            "Ich bin ein Student",
+            "Ich bin Student",
+            "Ich bin der Student",
+            "Ich bin eine Student"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        }
+      ]
+    },
+    "correccion": {
+      "titulo": "3️⃣ CORRECCIÓN Y FEEDBACK",
+      "ejercicios": [
+        {
+          "id": 1,
+          "respuesta_correcta": "Ich bin ein Lehrer",
+          "explicacion": "Correcto. Error: con profesiones NO se usa artículo.",
+          "feedback_motivador": "¡Bien detectado! Con profesiones: 'Ich bin Lehrer', sin artículo."
+        },
+        {
+          "id": 2,
+          "respuesta_correcta": "du bist",
+          "explicacion": "Correcto. Para 'du' usa 'bist'.",
+          "feedback_motivador": "¡Perfecto! Ya conoces la conjugación de 'du'."
+        },
+        {
+          "id": 3,
+          "respuesta_correcta": "Ich nicht bin müde",
+          "explicacion": "Correcto. Error: 'nicht' va después del verbo, no antes.",
+          "feedback_motivador": "¡Bien detectado! 'nicht' va después de 'bin'."
+        },
+        {
+          "id": 4,
+          "respuesta_correcta": "Bist du müde?",
+          "explicacion": "Correcto. En preguntas, el verbo va primero.",
+          "feedback_motivador": "¡Perfecto! Ya formas preguntas correctamente."
+        },
+        {
+          "id": 5,
+          "respuesta_correcta": "Ella está aquí.",
+          "explicacion": "Correcto. 'Sie ist hier' puede ser 'ella' o 'usted'.",
+          "feedback_motivador": "¡Bien! Ya traduces correctamente."
+        },
+        {
+          "id": 6,
+          "respuesta_correcta": "Ich bin nicht müde",
+          "explicacion": "Correcto. Orden: sujeto + verbo + nicht + complemento.",
+          "feedback_motivador": "¡Excelente! Ya ordenas negaciones correctamente."
+        },
+        {
+          "id": 7,
+          "respuesta_correcta": "'bist' es para 'du', 'ist' es para tercera persona",
+          "explicacion": "Correcto. 'du bist', 'er/sie/es ist'.",
+          "feedback_motivador": "¡Perfecto! Ya entiendes la diferencia."
+        },
+        {
+          "id": 8,
+          "respuesta_correcta": "Studentin",
+          "explicacion": "Correcto. El texto dice 'Ich bin Studentin'.",
+          "feedback_motivador": "¡Bien! Ya identificas información en textos."
+        },
+        {
+          "id": 9,
+          "respuesta_correcta": "Ich bin ein Lehrer und nicht bin müde",
+          "explicacion": "Correcto. Dos errores: artículo con profesión y 'nicht' mal colocado.",
+          "feedback_motivador": "¡Excelente! Ya detectas múltiples errores."
+        },
+        {
+          "id": 10,
+          "respuesta_correcta": "Ich bin nicht müde.",
+          "explicacion": "Correcto. 'nicht' después del verbo.",
+          "feedback_motivador": "¡Perfecto! Ya negas correctamente."
+        },
+        {
+          "id": 11,
+          "respuesta_correcta": "Bist du Lehrer?",
+          "explicacion": "Correcto. En preguntas, verbo primero. Sin artículo con profesión.",
+          "feedback_motivador": "¡Excelente! Ya formas preguntas completas."
+        },
+        {
+          "id": 12,
+          "respuesta_correcta": "Usar artículo indefinido",
+          "explicacion": "Correcto. Error común: 'Ich bin ein Lehrer' (incorrecto).",
+          "feedback_motivador": "¡Perfecto! Ya conoces este error típico."
+        },
+        {
+          "id": 13,
+          "respuesta_correcta": "4",
+          "explicacion": "Correcto. Usa 'bin' 4 veces en el texto.",
+          "feedback_motivador": "¡Bien! Ya cuentas conjugaciones en contexto."
+        },
+        {
+          "id": 14,
+          "respuesta_correcta": "Bist du Lehrer? Nein, ich bin nicht müde.",
+          "explicacion": "Correcto. Pregunta con verbo primero, negación correcta.",
+          "feedback_motivador": "¡Increíble! Ya traduces diálogos completos."
+        },
+        {
+          "id": 15,
+          "respuesta_correcta": "Ich bin Student",
+          "explicacion": "Correcto. Con profesiones NO se usa artículo.",
+          "feedback_motivador": "¡Perfecto! Ya dominas esta regla importante."
+        }
+      ]
+    },
+    "puntuacion": {
+      "titulo": "4️⃣ PUNTUACIÓN",
+      "sistema": {
+        "descripcion": "Sistema de puntos estilo Duolingo",
+        "puntos_por_ejercicio": {
+          "facil": 10,
+          "medio": 15,
+          "reto": 20
+        },
+        "penalizacion_errores": "Se resta 2 puntos por cada error en ejercicios fáciles, 3 puntos en medios y 5 puntos en retos",
+        "puntuacion_maxima": 250,
+        "valoraciones": [
+          {
+            "rango": "225-250 puntos",
+            "estrellas": "⭐⭐⭐⭐⭐",
+            "mensaje": "¡Perfecto! Dominas completamente el verbo 'sein'. 🏆"
+          },
+          {
+            "rango": "200-224 puntos",
+            "estrellas": "⭐⭐⭐⭐☆",
+            "mensaje": "¡Excelente! Tienes un muy buen dominio del verbo 'sein'. 🌟"
+          },
+          {
+            "rango": "175-199 puntos",
+            "estrellas": "⭐⭐⭐☆☆",
+            "mensaje": "¡Muy bien! Tienes un buen nivel, sigue practicando. 💪"
+          },
+          {
+            "rango": "150-174 puntos",
+            "estrellas": "⭐⭐☆☆☆",
+            "mensaje": "Bien, pero necesitas repasar la conjugación de 'sein'. 📚"
+          },
+          {
+            "rango": "0-149 puntos",
+            "estrellas": "⭐☆☆☆☆",
+            "mensaje": "No te desanimes, repasa la explicación y vuelve a intentarlo. 💪"
+          }
+        ]
+      },
+      "desglose_ejercicios": [
+        {"id": 1, "puntos": 15},
+        {"id": 2, "puntos": 15},
+        {"id": 3, "puntos": 15},
+        {"id": 4, "puntos": 15},
+        {"id": 5, "puntos": 15},
+        {"id": 6, "puntos": 15},
+        {"id": 7, "puntos": 15},
+        {"id": 8, "puntos": 15},
+        {"id": 9, "puntos": 20},
+        {"id": 10, "puntos": 20},
+        {"id": 11, "puntos": 20},
+        {"id": 12, "puntos": 20},
+        {"id": 13, "puntos": 20},
+        {"id": 14, "puntos": 25},
+        {"id": 15, "puntos": 20}
+      ]
+    }
+  }
+}

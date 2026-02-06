@@ -1,0 +1,51 @@
+{
+  "nivel": "A1",
+  "libro": "Momente A1",
+  "estructura": {
+    "unidad_1": {
+      "numero": 1,
+      "titulo": "Kennenlernen - Conocerse",
+      "temas": [
+        {
+          "numero": 1,
+          "titulo": "Presentaciones y saludos básicos",
+          "archivo": "unidad-1/tema-1-presentaciones-saludos.json",
+          "contenidos_principales": [
+            "Saludos según la hora del día",
+            "Presentarse: Ich heiße... / Mein Name ist...",
+            "Preguntar el nombre: Wie heißen Sie? / Wie heißt du?",
+            "Preguntar el origen: Woher kommst du?",
+            "Mucho gusto: Freut mich!"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "El alfabeto alemán y pronunciación",
+          "archivo": "unidad-1/tema-2-alfabeto-pronunciacion.json",
+          "contenidos_principales": [
+            "Alfabeto alemán básico",
+            "Vocales con Umlaut: ä, ö, ü",
+            "La letra ß (Eszett)",
+            "Consonantes especiales: W, V, Z, J, CH, SCH",
+            "Vocales largas y cortas",
+            "Acentos y entonación"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Números del 0 al 20",
+          "archivo": "unidad-1/tema-3-numeros-0-20.json",
+          "contenidos_principales": [
+            "Números básicos (0-12)",
+            "Números del 13 al 19",
+            "El número 20: zwanzig",
+            "Usar números con sustantivos",
+            "Preguntar la edad: Wie alt bist du?"
+          ]
+        }
+      ]
+    }
+  },
+  "nota": "Este índice se actualizará conforme se vayan completando todas las unidades del nivel A1"
+}
+

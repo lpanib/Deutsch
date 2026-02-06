@@ -1,0 +1,468 @@
+{
+  "unidad": 1,
+  "tema": 2,
+  "titulo": "El alfabeto alemán y pronunciación",
+  "contenido": {
+    "explicacion": {
+      "titulo": "1️⃣ EXPLICACIÓN",
+      "secciones": [
+        {
+          "subtitulo": "Letras especiales",
+          "ejemplos": [
+            {
+              "aleman": "ä",
+              "traduccion": "Se pronuncia como 'e' española",
+              "ejemplo": "Mädchen (niña)"
+            },
+            {
+              "aleman": "ö",
+              "traduccion": "Sonido único, redondea labios",
+              "ejemplo": "schön (bonito)"
+            },
+            {
+              "aleman": "ü",
+              "traduccion": "Sonido único, labios muy redondeados",
+              "ejemplo": "Tür (puerta)"
+            },
+            {
+              "aleman": "ß",
+              "traduccion": "Se pronuncia como 's' fuerte",
+              "ejemplo": "Straße (calle)"
+            }
+          ],
+          "nota_importante": "Las vocales con Umlaut (ä, ö, ü) son letras diferentes, no 'a', 'o', 'u' con puntos. Cambian el significado: schon (ya) ≠ schön (bonito)."
+        },
+        {
+          "subtitulo": "Consonantes importantes",
+          "ejemplos": [
+            {
+              "aleman": "W",
+              "traduccion": "Se pronuncia como 'V' española",
+              "ejemplo": "Wasser (agua)"
+            },
+            {
+              "aleman": "V",
+              "traduccion": "Se pronuncia como 'F' en palabras alemanas",
+              "ejemplo": "Vater (padre)"
+            },
+            {
+              "aleman": "Z",
+              "traduccion": "Se pronuncia como 'ts'",
+              "ejemplo": "zwei (dos)"
+            },
+            {
+              "aleman": "J",
+              "traduccion": "Se pronuncia como 'Y' española",
+              "ejemplo": "ja (sí)"
+            },
+            {
+              "aleman": "CH",
+              "traduccion": "Sonido único, como 'j' suave",
+              "ejemplo": "ich (yo)"
+            },
+            {
+              "aleman": "SCH",
+              "traduccion": "Se pronuncia como 'sh' inglés",
+              "ejemplo": "Schule (escuela)"
+            }
+          ]
+        },
+        {
+          "subtitulo": "Acento",
+          "ejemplos": [
+            "HAL-lo (no 'hal-LO')",
+            "DEUTSCH-land",
+            "SCHU-le"
+          ],
+          "nota_importante": "El acento tónico generalmente está en la primera sílaba."
+        },
+        {
+          "subtitulo": "Errores muy comunes",
+          "errores": [
+            {
+              "error": "Pronunciar 'W' como 'u' doble",
+              "correccion": "Se pronuncia como 'V' española",
+              "explicacion": "Wasser = 'Vasser', no 'Uasser'."
+            },
+            {
+              "error": "Pronunciar 'V' como 'V' española",
+              "correccion": "En palabras alemanas se pronuncia como 'F'",
+              "explicacion": "Vater = 'Fater', no 'Vater'."
+            },
+            {
+              "error": "Pronunciar 'Z' como 'S'",
+              "correccion": "Se pronuncia como 'ts'",
+              "explicacion": "zwei = 'tsvai', no 'svai'."
+            },
+            {
+              "error": "Ignorar los puntos del Umlaut",
+              "correccion": "Son letras diferentes",
+              "explicacion": "schon (ya) ≠ schön (bonito)."
+            }
+          ]
+        }
+      ]
+    },
+    "ejercicios": {
+      "titulo": "2️⃣ EJERCICIOS INTERACTIVOS",
+      "nivel": "fácil → medio → reto",
+      "ejercicios": [
+        {
+          "id": 1,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál de estas palabras contiene un ERROR de pronunciación típico?",
+          "opciones": [
+            "Wasser (pronunciado como 'Vasser')",
+            "Wasser (pronunciado como 'Uasser')",
+            "Vater (pronunciado como 'Fater')",
+            "zwei (pronunciado como 'tsvai')"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 2,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la diferencia entre 'schon' y 'schön'?",
+          "opciones": [
+            "No hay diferencia",
+            "Una tiene Umlaut y significa 'bonito', la otra 'ya'",
+            "Una es formal y la otra informal",
+            "Una es singular y la otra plural"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 3,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cómo se pronuncia 'Vater'?",
+          "opciones": [
+            "Como 'Vater' (V española)",
+            "Como 'Fater' (F)",
+            "Como 'Bater' (B)",
+            "Como 'Water' (W)"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 4,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál contiene una vocal con Umlaut?",
+          "opciones": [
+            "Schule",
+            "Mädchen",
+            "Buch",
+            "Haus"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 5,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cómo se escribe 'ß' en mayúsculas?",
+          "opciones": [
+            "ß",
+            "SS",
+            "SZ",
+            "S"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 6,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál de estas palabras tiene el acento INCORRECTO?",
+          "opciones": [
+            "HAL-lo",
+            "hal-LO",
+            "DEUTSCH-land",
+            "SCHU-le"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 7,
+          "tipo": "traduccion",
+          "nivel": "medio",
+          "direccion": "DE → ES",
+          "texto": "Mädchen",
+          "respuesta_correcta": "niña",
+          "puntos": 15
+        },
+        {
+          "id": 8,
+          "tipo": "eleccion_multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál se pronuncia como 'sh' inglés?",
+          "opciones": [
+            "CH",
+            "SCH",
+            "Z",
+            "J"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 15
+        },
+        {
+          "id": 9,
+          "tipo": "comprension_lectora",
+          "nivel": "reto",
+          "texto": "Das Mädchen geht in die schöne Schule.",
+          "pregunta": "¿Cuántas palabras con Umlaut hay en esta frase?",
+          "opciones": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 10,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál de estas palabras contiene 'ß'?",
+          "opciones": [
+            "Schule",
+            "Straße",
+            "Schön",
+            "Mädchen"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        },
+        {
+          "id": 11,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es el ERROR más común al pronunciar 'zwei'?",
+          "opciones": [
+            "Pronunciarlo como 'svai'",
+            "Pronunciarlo como 'tsvai'",
+            "Pronunciarlo como 'zvai'",
+            "Pronunciarlo como 'dwei'"
+          ],
+          "respuesta_correcta": 0,
+          "puntos": 20
+        },
+        {
+          "id": 12,
+          "tipo": "traduccion",
+          "nivel": "reto",
+          "direccion": "ES → DE",
+          "texto": "calle",
+          "respuesta_correcta": "Straße",
+          "respuestas_alternativas": ["Strasse"],
+          "puntos": 20
+        },
+        {
+          "id": 13,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál de estas palabras tiene vocal larga?",
+          "opciones": [
+            "Mann",
+            "Bett",
+            "Tag",
+            "Hand"
+          ],
+          "respuesta_correcta": 2,
+          "puntos": 20
+        },
+        {
+          "id": 14,
+          "tipo": "comprension_lectora",
+          "nivel": "reto",
+          "texto": "Ich heiße Jürgen. Ich komme aus München.",
+          "pregunta": "¿Cuántas palabras con Umlaut hay?",
+          "opciones": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 25
+        },
+        {
+          "id": 15,
+          "tipo": "eleccion_multiple",
+          "nivel": "reto",
+          "pregunta": "¿Cuál es la pronunciación CORRECTA de 'Jahr'?",
+          "opciones": [
+            "Como 'Jar' (J española)",
+            "Como 'Yar' (Y española)",
+            "Como 'Har' (H)",
+            "Como 'Char' (CH)"
+          ],
+          "respuesta_correcta": 1,
+          "puntos": 20
+        }
+      ]
+    },
+    "correccion": {
+      "titulo": "3️⃣ CORRECCIÓN Y FEEDBACK",
+      "ejercicios": [
+        {
+          "id": 1,
+          "respuesta_correcta": "Wasser (pronunciado como 'Uasser')",
+          "explicacion": "Correcto. Error típico: 'W' se pronuncia como 'V', no como 'U'.",
+          "feedback_motivador": "¡Bien detectado! 'W' = 'V' española."
+        },
+        {
+          "id": 2,
+          "respuesta_correcta": "Una tiene Umlaut y significa 'bonito', la otra 'ya'",
+          "explicacion": "Correcto. 'schön' (con ö) = bonito, 'schon' (sin ö) = ya.",
+          "feedback_motivador": "¡Perfecto! Ya entiendes la importancia del Umlaut."
+        },
+        {
+          "id": 3,
+          "respuesta_correcta": "Como 'Fater' (F)",
+          "explicacion": "Correcto. En palabras alemanas, 'V' se pronuncia como 'F'.",
+          "feedback_motivador": "¡Bien! Ya conoces esta regla importante."
+        },
+        {
+          "id": 4,
+          "respuesta_correcta": "Mädchen",
+          "explicacion": "Correcto. 'Mädchen' contiene 'ä' (Umlaut).",
+          "feedback_motivador": "¡Perfecto! Ya identificas los Umlaut."
+        },
+        {
+          "id": 5,
+          "respuesta_correcta": "SS",
+          "explicacion": "Correcto. 'ß' en mayúsculas se escribe 'SS'.",
+          "feedback_motivador": "¡Bien! Ya conoces esta regla."
+        },
+        {
+          "id": 6,
+          "respuesta_correcta": "hal-LO",
+          "explicacion": "Correcto. Error: el acento va en la primera sílaba 'HAL-lo'.",
+          "feedback_motivador": "¡Excelente! Ya conoces dónde va el acento."
+        },
+        {
+          "id": 7,
+          "respuesta_correcta": "niña",
+          "explicacion": "Correcto. 'Mädchen' = niña.",
+          "feedback_motivador": "¡Bien! Ya traduces palabras con Umlaut."
+        },
+        {
+          "id": 8,
+          "respuesta_correcta": "SCH",
+          "explicacion": "Correcto. 'SCH' se pronuncia como 'sh' inglés.",
+          "feedback_motivador": "¡Perfecto! Ya conoces esta combinación."
+        },
+        {
+          "id": 9,
+          "respuesta_correcta": "2",
+          "explicacion": "Correcto. 'Mädchen' (ä) y 'schöne' (ö) tienen Umlaut.",
+          "feedback_motivador": "¡Excelente! Ya identificas Umlaut en contexto."
+        },
+        {
+          "id": 10,
+          "respuesta_correcta": "Straße",
+          "explicacion": "Correcto. 'Straße' contiene 'ß'.",
+          "feedback_motivador": "¡Bien! Ya reconoces la 'ß'."
+        },
+        {
+          "id": 11,
+          "respuesta_correcta": "Pronunciarlo como 'svai'",
+          "explicacion": "Correcto. Error común: 'Z' se pronuncia 'ts', no 's'.",
+          "feedback_motivador": "¡Perfecto! Ya conoces este error típico."
+        },
+        {
+          "id": 12,
+          "respuesta_correcta": "Straße",
+          "explicacion": "Correcto. 'calle' = 'Straße' (con ß).",
+          "feedback_motivador": "¡Excelente! Ya usas correctamente la 'ß'."
+        },
+        {
+          "id": 13,
+          "respuesta_correcta": "Tag",
+          "explicacion": "Correcto. 'Tag' tiene vocal larga (una consonante después).",
+          "feedback_motivador": "¡Bien! Ya distingues vocales largas y cortas."
+        },
+        {
+          "id": 14,
+          "respuesta_correcta": "2",
+          "explicacion": "Correcto. 'Jürgen' (ü) y 'München' (ü) tienen Umlaut.",
+          "feedback_motivador": "¡Perfecto! Ya cuentas Umlaut en textos."
+        },
+        {
+          "id": 15,
+          "respuesta_correcta": "Como 'Yar' (Y española)",
+          "explicacion": "Correcto. 'J' se pronuncia como 'Y' española.",
+          "feedback_motivador": "¡Excelente! Ya conoces la pronunciación de 'J'."
+        }
+      ]
+    },
+    "puntuacion": {
+      "titulo": "4️⃣ PUNTUACIÓN",
+      "sistema": {
+        "descripcion": "Sistema de puntos estilo Duolingo",
+        "puntos_por_ejercicio": {
+          "facil": 10,
+          "medio": 15,
+          "reto": 20
+        },
+        "penalizacion_errores": "Se resta 2 puntos por cada error en ejercicios fáciles, 3 puntos en medios y 5 puntos en retos",
+        "puntuacion_maxima": 280,
+        "valoraciones": [
+          {
+            "rango": "252-280 puntos",
+            "estrellas": "⭐⭐⭐⭐⭐",
+            "mensaje": "¡Perfecto! Dominas completamente la pronunciación alemana. 🏆"
+          },
+          {
+            "rango": "224-251 puntos",
+            "estrellas": "⭐⭐⭐⭐☆",
+            "mensaje": "¡Excelente! Tienes un muy buen dominio de la pronunciación. 🌟"
+          },
+          {
+            "rango": "196-223 puntos",
+            "estrellas": "⭐⭐⭐☆☆",
+            "mensaje": "¡Muy bien! Tienes un buen nivel, sigue practicando. 💪"
+          },
+          {
+            "rango": "168-195 puntos",
+            "estrellas": "⭐⭐☆☆☆",
+            "mensaje": "Bien, pero necesitas repasar algunos sonidos. 📚"
+          },
+          {
+            "rango": "0-167 puntos",
+            "estrellas": "⭐☆☆☆☆",
+            "mensaje": "No te desanimes, repasa la explicación y vuelve a intentarlo. 💪"
+          }
+        ]
+      },
+      "desglose_ejercicios": [
+        {"id": 1, "puntos": 15},
+        {"id": 2, "puntos": 15},
+        {"id": 3, "puntos": 15},
+        {"id": 4, "puntos": 15},
+        {"id": 5, "puntos": 15},
+        {"id": 6, "puntos": 15},
+        {"id": 7, "puntos": 15},
+        {"id": 8, "puntos": 15},
+        {"id": 9, "puntos": 20},
+        {"id": 10, "puntos": 20},
+        {"id": 11, "puntos": 20},
+        {"id": 12, "puntos": 20},
+        {"id": 13, "puntos": 20},
+        {"id": 14, "puntos": 25},
+        {"id": 15, "puntos": 20}
+      ]
+    }
+  }
+}
